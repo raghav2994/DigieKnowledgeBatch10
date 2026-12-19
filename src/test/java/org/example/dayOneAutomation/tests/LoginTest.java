@@ -42,7 +42,7 @@ public class LoginTest {
         Assert.assertEquals(productsPage.getPageTitle(), "Products", "Login failed: Products page title mismatch.");
     }
 
-    @Test(description = "Verify error message appears for locked out user")
+    @Test(description = "Verify error message appears for locked out user.")
     public void loginErrorTest() {
         LoginPage loginPage = new LoginPage(driver);
         loginPage.login("locked_out_user", "secret_sauce");
