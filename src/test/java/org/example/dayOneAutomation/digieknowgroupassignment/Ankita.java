@@ -6,10 +6,30 @@ import org.testng.Assert;
 
 public class Ankita {
 
-    public static int RajiniMethod(int a, int b) {
+    public static int RajiniMethod(int a, int b) throws InterruptedException {
 
         int sum = a + b;
         return (sum);
+    }
+
+    public static void main(String[] args) throws InterruptedException {
+        System.out.println("Hello Everyone");
+
+        RajiniMethod(5,10);
+        LoginMethod();
+
+        int a=5, b=10,sum=0;
+        sum=add(a,b);
+        System.out.println("Addition of a and b is - "+sum);
+    }
+
+    public static int add(int a, int b){
+        int sum = a + b;
+        return sum;
+    }
+
+    public static void sajan(){
+        System.out.println("Hello, this is Sajan!");
     }
 
     public static void LoginMethod() throws InterruptedException {
@@ -38,16 +58,11 @@ public class Ankita {
 
     }
 
-    public static void main(String[] args) throws InterruptedException {
-        System.out.println("Hello Everyone");
-
-            RajiniMethod(5,10);
-
-            LoginMethod();
 
     }
 
-}
+
+
 
 /*
 
