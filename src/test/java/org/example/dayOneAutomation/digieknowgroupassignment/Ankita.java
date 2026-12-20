@@ -29,7 +29,7 @@ public class Ankita {
     }
 
     public static void sajan(){
-        System.out.println("Hello, this is Sajan!");
+        System.out.println("Hello, this is Sajan!.");
     }
 
     public static void LoginMethod() throws InterruptedException {
