@@ -5,6 +5,10 @@ public class Ankita {
     public static void main(String[] args){
         System.out.println("Hello Everyone");
     }
+
+    public static void sajan(){
+        System.out.println("Hello, this is Sajan!");
+    }
 }
 
 
