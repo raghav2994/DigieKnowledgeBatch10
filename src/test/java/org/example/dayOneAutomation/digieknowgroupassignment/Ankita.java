@@ -13,6 +13,10 @@ public class Ankita {
         int sum = a + b;
         return sum;
     }
+
+    public static void sajan(){
+        System.out.println("Hello, this is Sajan!");
+    }
 }
 
 
