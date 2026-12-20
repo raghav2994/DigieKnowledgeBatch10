@@ -4,6 +4,14 @@ public class Ankita {
 
     public static void main(String[] args){
         System.out.println("Hello Everyone");
+        int a=5, b=10,sum=0;
+        sum=add(a,b);
+        System.out.println("Addition of a and b is - "+sum);
+    }
+
+    public static int add(int a, int b){
+        int sum = a + b;
+        return sum;
     }
 
     public static void sajan(){
