@@ -15,4 +15,15 @@ public class Ankita {
         return a + b;
     }
 
+
+
+    public static void sajan() {
+        System.out.println("Hello, this is Sajan!.");
+    }
+
+
+    public void displayMessage() {
+        System.out.println("Learning Git with Java");
+    }
+
 }
