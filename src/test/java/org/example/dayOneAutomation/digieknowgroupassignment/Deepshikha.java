@@ -5,6 +5,7 @@ public class Deepshikha {
     {
         System.out.println("DeepshikhaSarkar understood basics of GIT....");
         //cloning done
-        //on the way to add, comit and push
+        //on the way to add, commit and push
+        //changing remote branch
     }
 }
